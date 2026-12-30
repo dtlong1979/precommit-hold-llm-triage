@@ -1,0 +1,247 @@
+{
+  "description": "Operational pre-commit hold trade-off and Config B queue-priority analysis at E3 (n=13 contracts)",
+  "policies": [
+    {
+      "id": "no_hold",
+      "label": "No pre-gate hold",
+      "inv_held": 0,
+      "ben_held": 0,
+      "n_contracts": 13,
+      "h_point": 0.0,
+      "h_ci95": [
+        0.0,
+        0.2471
+      ],
+      "f_point": 0.0,
+      "f_ci95": [
+        0.0,
+        0.2471
+      ],
+      "benign_hold_reduction_vs_configB_pct": 100.0,
+      "rho_star_point": {
+        "q=0.05": 19.0,
+        "q=0.10": 9.0,
+        "q=0.20": 4.0,
+        "q=0.30": 2.33,
+        "q=0.50": 1.0
+      },
+      "rho_star_at_h_lcb95": {
+        "q=0.05": 19.0,
+        "q=0.10": 9.0,
+        "q=0.20": 4.0,
+        "q=0.30": 2.33,
+        "q=0.50": 1.0
+      }
+    },
+    {
+      "id": "config_b",
+      "label": "Config B (hold all arrivals, FIFO)",
+      "inv_held": 13,
+      "ben_held": 13,
+      "n_contracts": 13,
+      "h_point": 1.0,
+      "h_ci95": [
+        0.7529,
+        1.0
+      ],
+      "f_point": 1.0,
+      "f_ci95": [
+        0.7529,
+        1.0
+      ],
+      "benign_hold_reduction_vs_configB_pct": 0.0
+    },
+    {
+      "id": "gemma",
+      "label": "Gemma 3 27B IT",
+      "inv_held": 13,
+      "ben_held": 3,
+      "n_contracts": 13,
+      "h_point": 1.0,
+      "h_ci95": [
+        0.7529,
+        1.0
+      ],
+      "f_point": 0.2308,
+      "f_ci95": [
+        0.0504,
+        0.5381
+      ],
+      "benign_hold_reduction_vs_configB_pct": 76.92,
+      "rho_star_point": {
+        "q=0.05": null,
+        "q=0.10": null,
+        "q=0.20": null,
+        "q=0.30": null,
+        "q=0.50": null
+      },
+      "rho_star_at_h_lcb95": {
+        "q=0.05": 59.16,
+        "q=0.10": 28.02,
+        "q=0.20": 12.45,
+        "q=0.30": 7.27,
+        "q=0.50": 3.11
+      },
+      "configB_priority_wait_reduction_pct": {
+        "u=0.50,q=0.10": 40.91,
+        "u=0.50,q=0.20": 38.1,
+        "u=0.70,q=0.10": 61.76,
+        "u=0.70,q=0.20": 58.95,
+        "u=0.85,q=0.10": 79.69,
+        "u=0.85,q=0.20": 77.71
+      },
+      "configB_class2_benign_wait_pct": {
+        "u=0.50,q=0.10": 18.2,
+        "u=0.50,q=0.20": 23.8,
+        "u=0.70,q=0.10": 27.5,
+        "u=0.70,q=0.20": 36.8,
+        "u=0.85,q=0.10": 35.4,
+        "u=0.85,q=0.20": 48.6
+      }
+    },
+    {
+      "id": "qwen2.5",
+      "label": "Qwen2.5 72B Instruct AWQ",
+      "inv_held": 12,
+      "ben_held": 1,
+      "n_contracts": 13,
+      "h_point": 0.9231,
+      "h_ci95": [
+        0.6397,
+        0.9981
+      ],
+      "f_point": 0.0769,
+      "f_ci95": [
+        0.0019,
+        0.3603
+      ],
+      "benign_hold_reduction_vs_configB_pct": 92.31,
+      "rho_star_point": {
+        "q=0.05": 228.0,
+        "q=0.10": 108.0,
+        "q=0.20": 48.0,
+        "q=0.30": 28.0,
+        "q=0.50": 12.0
+      },
+      "rho_star_at_h_lcb95": {
+        "q=0.05": 48.68,
+        "q=0.10": 23.06,
+        "q=0.20": 10.25,
+        "q=0.30": 5.98,
+        "q=0.50": 2.56
+      },
+      "configB_priority_wait_reduction_pct": {
+        "u=0.50,q=0.10": 41.42,
+        "u=0.50,q=0.20": 38.6,
+        "u=0.70,q=0.10": 60.1,
+        "u=0.70,q=0.20": 57.25,
+        "u=0.85,q=0.10": 75.03,
+        "u=0.85,q=0.20": 72.76
+      },
+      "configB_class2_benign_wait_pct": {
+        "u=0.50,q=0.10": 8.8,
+        "u=0.50,q=0.20": 14.0,
+        "u=0.70,q=0.10": 12.7,
+        "u=0.70,q=0.20": 20.8,
+        "u=0.85,q=0.10": 15.9,
+        "u=0.85,q=0.20": 26.5
+      }
+    },
+    {
+      "id": "mistral",
+      "label": "Mistral Small 3.2 24B Instruct",
+      "inv_held": 9,
+      "ben_held": 0,
+      "n_contracts": 13,
+      "h_point": 0.6923,
+      "h_ci95": [
+        0.3857,
+        0.9091
+      ],
+      "f_point": 0.0,
+      "f_ci95": [
+        0.0,
+        0.2471
+      ],
+      "benign_hold_reduction_vs_configB_pct": 100.0,
+      "rho_star_point": {
+        "q=0.05": 61.75,
+        "q=0.10": 29.25,
+        "q=0.20": 13.0,
+        "q=0.30": 7.58,
+        "q=0.50": 3.25
+      },
+      "rho_star_at_h_lcb95": {
+        "q=0.05": 30.93,
+        "q=0.10": 14.65,
+        "q=0.20": 6.51,
+        "q=0.30": 3.8,
+        "q=0.50": 1.63
+      },
+      "configB_priority_wait_reduction_pct": {
+        "u=0.50,q=0.10": 32.27,
+        "u=0.50,q=0.20": 29.75,
+        "u=0.70,q=0.10": 45.84,
+        "u=0.70,q=0.20": 42.93,
+        "u=0.85,q=0.10": 56.27,
+        "u=0.85,q=0.20": 53.36
+      },
+      "configB_class2_benign_wait_pct": {
+        "u=0.50,q=0.10": 3.6,
+        "u=0.50,q=0.20": 7.4,
+        "u=0.70,q=0.10": 5.1,
+        "u=0.70,q=0.20": 10.7,
+        "u=0.85,q=0.10": 6.3,
+        "u=0.85,q=0.20": 13.3
+      }
+    },
+    {
+      "id": "olmo",
+      "label": "OLMo 2 32B Instruct",
+      "inv_held": 1,
+      "ben_held": 0,
+      "n_contracts": 13,
+      "h_point": 0.0769,
+      "h_ci95": [
+        0.0019,
+        0.3603
+      ],
+      "f_point": 0.0,
+      "f_ci95": [
+        0.0,
+        0.2471
+      ],
+      "benign_hold_reduction_vs_configB_pct": 100.0,
+      "rho_star_point": {
+        "q=0.05": 20.58,
+        "q=0.10": 9.75,
+        "q=0.20": 4.33,
+        "q=0.30": 2.53,
+        "q=0.50": 1.08
+      },
+      "rho_star_at_h_lcb95": {
+        "q=0.05": 19.04,
+        "q=0.10": 9.02,
+        "q=0.20": 4.01,
+        "q=0.30": 2.34,
+        "q=0.50": 1.0
+      },
+      "configB_priority_wait_reduction_pct": {
+        "u=0.50,q=0.10": 3.47,
+        "u=0.50,q=0.20": 3.1,
+        "u=0.70,q=0.10": 4.87,
+        "u=0.70,q=0.20": 4.35,
+        "u=0.85,q=0.10": 5.92,
+        "u=0.85,q=0.20": 5.3
+      },
+      "configB_class2_benign_wait_pct": {
+        "u=0.50,q=0.10": 0.4,
+        "u=0.50,q=0.20": 0.8,
+        "u=0.70,q=0.10": 0.5,
+        "u=0.70,q=0.20": 1.1,
+        "u=0.85,q=0.10": 0.7,
+        "u=0.85,q=0.20": 1.3
+      }
+    }
+  ]
+}

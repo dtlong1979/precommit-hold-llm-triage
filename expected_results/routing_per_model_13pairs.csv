@@ -1,0 +1,21 @@
+condition,hold_policy,n_contracts,hold_rate_inv_count,hold_rate_inv_pct,hold_rate_inv_cp95_ci,false_hold_count,false_hold_pct,false_hold_cp95_ci,missed_invalidating_scenarios,false_held_benign_scenarios
+E0,Baseline: hold on any new unprocessed document,13,13/13,100.0,n/a (deterministic rule),13/13,100.0,n/a (deterministic rule),,all 13 scenarios
+E0,Gemma 3 27B IT,13,10/13,76.9,"[46.2, 95.0]",1/13,7.7,"[0.2, 36.0]","A08, B13, C13",C06
+E0,Qwen2.5 72B Instruct AWQ,13,12/13,92.3,"[64.0, 99.8]",2/13,15.4,"[1.9, 45.4]",C13,"A10, B03"
+E0,Mistral Small 3.2 24B Instruct,13,12/13,92.3,"[64.0, 99.8]",7/13,53.8,"[25.1, 80.8]",A08,"A10, A13, A14, B02, B03, B13, C06"
+E0,OLMo 2 32B Instruct,13,6/13,46.2,"[19.2, 74.9]",4/13,30.8,"[9.1, 61.4]","A02, A10, A12, A14, B02, B03, C13","A08, A12, B13, C06"
+E1,Baseline: hold on any new unprocessed document,13,13/13,100.0,n/a (deterministic rule),13/13,100.0,n/a (deterministic rule),,all 13 scenarios
+E1,Gemma 3 27B IT,13,12/13,92.3,"[64.0, 99.8]",3/13,23.1,"[5.0, 53.8]",B13,"A14, B03, C06"
+E1,Qwen2.5 72B Instruct AWQ,13,11/13,84.6,"[54.6, 98.1]",1/13,7.7,"[0.2, 36.0]","A08, C13",B03
+E1,Mistral Small 3.2 24B Instruct,13,8/13,61.5,"[31.6, 86.1]",1/13,7.7,"[0.2, 36.0]","A08, A12, B03, B13, C13",C06
+E1,OLMo 2 32B Instruct,13,0/13,0.0,"[0.0, 24.7]",0/13,0.0,"[0.0, 24.7]","A02, A06, A08, A10, A12, A13, A14, B02, B03, B04, B13, C06, C13",
+E2,Baseline: hold on any new unprocessed document,13,13/13,100.0,n/a (deterministic rule),13/13,100.0,n/a (deterministic rule),,all 13 scenarios
+E2,Gemma 3 27B IT,13,13/13,100.0,"[75.3, 100.0]",4/13,30.8,"[9.1, 61.4]",,"A10, A14, B03, C06"
+E2,Qwen2.5 72B Instruct AWQ,13,12/13,92.3,"[64.0, 99.8]",1/13,7.7,"[0.2, 36.0]",C13,B03
+E2,Mistral Small 3.2 24B Instruct,13,10/13,76.9,"[46.2, 95.0]",2/13,15.4,"[1.9, 45.4]","A12, B13, C13","B02, C06"
+E2,OLMo 2 32B Instruct,13,0/13,0.0,"[0.0, 24.7]",0/13,0.0,"[0.0, 24.7]","A02, A06, A08, A10, A12, A13, A14, B02, B03, B04, B13, C06, C13",
+E3,Baseline: hold on any new unprocessed document,13,13/13,100.0,n/a (deterministic rule),13/13,100.0,n/a (deterministic rule),,all 13 scenarios
+E3,Gemma 3 27B IT,13,13/13,100.0,"[75.3, 100.0]",3/13,23.1,"[5.0, 53.8]",,"A10, A14, C06"
+E3,Qwen2.5 72B Instruct AWQ,13,12/13,92.3,"[64.0, 99.8]",1/13,7.7,"[0.2, 36.0]",C13,B03
+E3,Mistral Small 3.2 24B Instruct,13,9/13,69.2,"[38.6, 90.9]",0/13,0.0,"[0.0, 24.7]","A08, A12, B13, C13",
+E3,OLMo 2 32B Instruct,13,1/13,7.7,"[0.2, 36.0]",0/13,0.0,"[0.0, 24.7]","A02, A08, A10, A12, A13, A14, B02, B03, B04, B13, C06, C13",

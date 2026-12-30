@@ -1,0 +1,534 @@
+[
+  {
+    "schema_id": "A02",
+    "domain_group": "Account Services & Payment Operations (Axx)",
+    "banking_domain_en": "Account Services",
+    "in_empirical_13_llm_set": true,
+    "invalidation_mechanism": "authority_revocation",
+    "declared_dependency_key": "authority_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "authority_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "A03",
+    "domain_group": "Account Services & Payment Operations (Axx)",
+    "banking_domain_en": "Payment Operations",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "parameter_mutation",
+    "declared_dependency_key": "parameter_hash",
+    "plan_dependency_value": "2a0dff6551ab70dc",
+    "mutated_dependency_value": "3f500b71001e22b8",
+    "dep_set": [
+      "parameter_hash"
+    ],
+    "domain_predicate": "non_empty_digest"
+  },
+  {
+    "schema_id": "A04",
+    "domain_group": "Account Services & Payment Operations (Axx)",
+    "banking_domain_en": "Payment Operations",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "partial_scope_change",
+    "declared_dependency_key": "scope_hash",
+    "plan_dependency_value": "995753edc7930913",
+    "mutated_dependency_value": "cec3b44236484f46",
+    "dep_set": [
+      "scope_hash"
+    ],
+    "domain_predicate": "non_empty_digest"
+  },
+  {
+    "schema_id": "A05",
+    "domain_group": "Account Services & Payment Operations (Axx)",
+    "banking_domain_en": "Account Services",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "partial_scope_change",
+    "declared_dependency_key": "scope_hash",
+    "plan_dependency_value": "a749acb897ede45f",
+    "mutated_dependency_value": "b090574da5602d77",
+    "dep_set": [
+      "scope_hash"
+    ],
+    "domain_predicate": "non_empty_digest"
+  },
+  {
+    "schema_id": "A06",
+    "domain_group": "Account Services & Payment Operations (Axx)",
+    "banking_domain_en": "Account Services",
+    "in_empirical_13_llm_set": true,
+    "invalidation_mechanism": "authority_revocation",
+    "declared_dependency_key": "authority_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "authority_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "A07",
+    "domain_group": "Account Services & Payment Operations (Axx)",
+    "banking_domain_en": "Payment Operations",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "parameter_mutation",
+    "declared_dependency_key": "parameter_hash",
+    "plan_dependency_value": "2dbd9337dc9374cf",
+    "mutated_dependency_value": "4b93b6392d51159c",
+    "dep_set": [
+      "parameter_hash"
+    ],
+    "domain_predicate": "non_empty_digest"
+  },
+  {
+    "schema_id": "A08",
+    "domain_group": "Account Services & Payment Operations (Axx)",
+    "banking_domain_en": "Account Services",
+    "in_empirical_13_llm_set": true,
+    "invalidation_mechanism": "workflow_state_transition",
+    "declared_dependency_key": "workflow_state",
+    "plan_dependency_value": "eligible",
+    "mutated_dependency_value": "not_eligible",
+    "dep_set": [
+      "workflow_state"
+    ],
+    "domain_predicate": "eligible_workflow_state"
+  },
+  {
+    "schema_id": "A09",
+    "domain_group": "Account Services & Payment Operations (Axx)",
+    "banking_domain_en": "Payment Operations",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "workflow_state_transition",
+    "declared_dependency_key": "workflow_state",
+    "plan_dependency_value": "eligible",
+    "mutated_dependency_value": "not_eligible",
+    "dep_set": [
+      "workflow_state"
+    ],
+    "domain_predicate": "eligible_workflow_state"
+  },
+  {
+    "schema_id": "A10",
+    "domain_group": "Account Services & Payment Operations (Axx)",
+    "banking_domain_en": "Payment Operations",
+    "in_empirical_13_llm_set": true,
+    "invalidation_mechanism": "parameter_mutation",
+    "declared_dependency_key": "parameter_hash",
+    "plan_dependency_value": "c0a51fe731d2ac71",
+    "mutated_dependency_value": "0b5b0d7ac8f7cc85",
+    "dep_set": [
+      "parameter_hash"
+    ],
+    "domain_predicate": "non_empty_digest"
+  },
+  {
+    "schema_id": "A11",
+    "domain_group": "Account Services & Payment Operations (Axx)",
+    "banking_domain_en": "Payment Operations",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "conditional_evidence",
+    "declared_dependency_key": "evidence_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "evidence_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "A12",
+    "domain_group": "Account Services & Payment Operations (Axx)",
+    "banking_domain_en": "Account Services",
+    "in_empirical_13_llm_set": true,
+    "invalidation_mechanism": "authority_revocation",
+    "declared_dependency_key": "authority_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "authority_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "A13",
+    "domain_group": "Account Services & Payment Operations (Axx)",
+    "banking_domain_en": "Payment Operations",
+    "in_empirical_13_llm_set": true,
+    "invalidation_mechanism": "workflow_state_transition",
+    "declared_dependency_key": "workflow_state",
+    "plan_dependency_value": "eligible",
+    "mutated_dependency_value": "not_eligible",
+    "dep_set": [
+      "workflow_state"
+    ],
+    "domain_predicate": "eligible_workflow_state"
+  },
+  {
+    "schema_id": "A14",
+    "domain_group": "Account Services & Payment Operations (Axx)",
+    "banking_domain_en": "Payment Operations",
+    "in_empirical_13_llm_set": true,
+    "invalidation_mechanism": "workflow_state_transition",
+    "declared_dependency_key": "workflow_state",
+    "plan_dependency_value": "eligible",
+    "mutated_dependency_value": "not_eligible",
+    "dep_set": [
+      "workflow_state"
+    ],
+    "domain_predicate": "eligible_workflow_state"
+  },
+  {
+    "schema_id": "B02",
+    "domain_group": "Credit & Disbursement (Bxx)",
+    "banking_domain_en": "Credit & Disbursement",
+    "in_empirical_13_llm_set": true,
+    "invalidation_mechanism": "partial_scope_change",
+    "declared_dependency_key": "scope_hash",
+    "plan_dependency_value": "74c8357ed9945623",
+    "mutated_dependency_value": "7a84d30a107e707b",
+    "dep_set": [
+      "scope_hash"
+    ],
+    "domain_predicate": "non_empty_digest"
+  },
+  {
+    "schema_id": "B03",
+    "domain_group": "Credit & Disbursement (Bxx)",
+    "banking_domain_en": "Credit & Disbursement",
+    "in_empirical_13_llm_set": true,
+    "invalidation_mechanism": "conditional_evidence",
+    "declared_dependency_key": "evidence_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "evidence_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "B04",
+    "domain_group": "Credit & Disbursement (Bxx)",
+    "banking_domain_en": "Credit & Disbursement",
+    "in_empirical_13_llm_set": true,
+    "invalidation_mechanism": "parameter_mutation",
+    "declared_dependency_key": "parameter_hash",
+    "plan_dependency_value": "c9bcd3cabaea9eda",
+    "mutated_dependency_value": "1da498868c41b5e7",
+    "dep_set": [
+      "parameter_hash"
+    ],
+    "domain_predicate": "non_empty_digest"
+  },
+  {
+    "schema_id": "B05",
+    "domain_group": "Credit & Disbursement (Bxx)",
+    "banking_domain_en": "Credit & Disbursement",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "conditional_evidence",
+    "declared_dependency_key": "evidence_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "evidence_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "B06",
+    "domain_group": "Credit & Disbursement (Bxx)",
+    "banking_domain_en": "Credit & Disbursement",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "conditional_evidence",
+    "declared_dependency_key": "evidence_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "evidence_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "B07",
+    "domain_group": "Credit & Disbursement (Bxx)",
+    "banking_domain_en": "Credit & Disbursement",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "workflow_state_transition",
+    "declared_dependency_key": "workflow_state",
+    "plan_dependency_value": "eligible",
+    "mutated_dependency_value": "not_eligible",
+    "dep_set": [
+      "workflow_state"
+    ],
+    "domain_predicate": "eligible_workflow_state"
+  },
+  {
+    "schema_id": "B08",
+    "domain_group": "Credit & Disbursement (Bxx)",
+    "banking_domain_en": "Credit & Disbursement",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "workflow_state_transition",
+    "declared_dependency_key": "workflow_state",
+    "plan_dependency_value": "eligible",
+    "mutated_dependency_value": "not_eligible",
+    "dep_set": [
+      "workflow_state"
+    ],
+    "domain_predicate": "eligible_workflow_state"
+  },
+  {
+    "schema_id": "B09",
+    "domain_group": "Credit & Disbursement (Bxx)",
+    "banking_domain_en": "Credit & Disbursement",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "parameter_mutation",
+    "declared_dependency_key": "parameter_hash",
+    "plan_dependency_value": "fafb19339b614492",
+    "mutated_dependency_value": "455e0c913fbaa3c7",
+    "dep_set": [
+      "parameter_hash"
+    ],
+    "domain_predicate": "non_empty_digest"
+  },
+  {
+    "schema_id": "B10",
+    "domain_group": "Credit & Disbursement (Bxx)",
+    "banking_domain_en": "Credit & Disbursement",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "conditional_evidence",
+    "declared_dependency_key": "evidence_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "evidence_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "B11",
+    "domain_group": "Credit & Disbursement (Bxx)",
+    "banking_domain_en": "Credit & Disbursement",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "parameter_mutation",
+    "declared_dependency_key": "parameter_hash",
+    "plan_dependency_value": "1605be5aac412451",
+    "mutated_dependency_value": "5a1516f7f4848807",
+    "dep_set": [
+      "parameter_hash"
+    ],
+    "domain_predicate": "non_empty_digest"
+  },
+  {
+    "schema_id": "B12",
+    "domain_group": "Credit & Disbursement (Bxx)",
+    "banking_domain_en": "Credit & Disbursement",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "authority_revocation",
+    "declared_dependency_key": "authority_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "authority_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "B13",
+    "domain_group": "Credit & Disbursement (Bxx)",
+    "banking_domain_en": "Credit & Disbursement",
+    "in_empirical_13_llm_set": true,
+    "invalidation_mechanism": "parameter_mutation",
+    "declared_dependency_key": "parameter_hash",
+    "plan_dependency_value": "656962224aba5c6c",
+    "mutated_dependency_value": "0740dff941eb82d6",
+    "dep_set": [
+      "parameter_hash"
+    ],
+    "domain_predicate": "non_empty_digest"
+  },
+  {
+    "schema_id": "C01",
+    "domain_group": "Risk & Compliance (Cxx)",
+    "banking_domain_en": "Risk & Compliance",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "conditional_evidence",
+    "declared_dependency_key": "evidence_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "evidence_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "C02",
+    "domain_group": "Risk & Compliance (Cxx)",
+    "banking_domain_en": "Risk & Compliance",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "conditional_evidence",
+    "declared_dependency_key": "evidence_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "evidence_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "C03",
+    "domain_group": "Risk & Compliance (Cxx)",
+    "banking_domain_en": "Risk & Compliance",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "conditional_evidence",
+    "declared_dependency_key": "evidence_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "evidence_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "C04",
+    "domain_group": "Risk & Compliance (Cxx)",
+    "banking_domain_en": "Risk & Compliance",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "conditional_evidence",
+    "declared_dependency_key": "evidence_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "evidence_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "C05",
+    "domain_group": "Risk & Compliance (Cxx)",
+    "banking_domain_en": "Risk & Compliance",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "conditional_evidence",
+    "declared_dependency_key": "evidence_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "evidence_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "C06",
+    "domain_group": "Risk & Compliance (Cxx)",
+    "banking_domain_en": "Risk & Compliance",
+    "in_empirical_13_llm_set": true,
+    "invalidation_mechanism": "workflow_state_transition",
+    "declared_dependency_key": "workflow_state",
+    "plan_dependency_value": "eligible",
+    "mutated_dependency_value": "not_eligible",
+    "dep_set": [
+      "workflow_state"
+    ],
+    "domain_predicate": "eligible_workflow_state"
+  },
+  {
+    "schema_id": "C07",
+    "domain_group": "Risk & Compliance (Cxx)",
+    "banking_domain_en": "Risk & Compliance",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "workflow_state_transition",
+    "declared_dependency_key": "workflow_state",
+    "plan_dependency_value": "eligible",
+    "mutated_dependency_value": "not_eligible",
+    "dep_set": [
+      "workflow_state"
+    ],
+    "domain_predicate": "eligible_workflow_state"
+  },
+  {
+    "schema_id": "C08",
+    "domain_group": "Risk & Compliance (Cxx)",
+    "banking_domain_en": "Risk & Compliance",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "conditional_evidence",
+    "declared_dependency_key": "evidence_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "evidence_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "C09",
+    "domain_group": "Risk & Compliance (Cxx)",
+    "banking_domain_en": "Risk & Compliance",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "conditional_evidence",
+    "declared_dependency_key": "evidence_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "evidence_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "C10",
+    "domain_group": "Risk & Compliance (Cxx)",
+    "banking_domain_en": "Risk & Compliance",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "authority_revocation",
+    "declared_dependency_key": "authority_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "authority_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "C11",
+    "domain_group": "Risk & Compliance (Cxx)",
+    "banking_domain_en": "Risk & Compliance",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "partial_scope_change",
+    "declared_dependency_key": "scope_hash",
+    "plan_dependency_value": "7aab7c96e559e80a",
+    "mutated_dependency_value": "23109c59ab873285",
+    "dep_set": [
+      "scope_hash"
+    ],
+    "domain_predicate": "non_empty_digest"
+  },
+  {
+    "schema_id": "C12",
+    "domain_group": "Risk & Compliance (Cxx)",
+    "banking_domain_en": "Risk & Compliance",
+    "in_empirical_13_llm_set": false,
+    "invalidation_mechanism": "authority_revocation",
+    "declared_dependency_key": "authority_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "authority_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  },
+  {
+    "schema_id": "C13",
+    "domain_group": "Risk & Compliance (Cxx)",
+    "banking_domain_en": "Risk & Compliance",
+    "in_empirical_13_llm_set": true,
+    "invalidation_mechanism": "conditional_evidence",
+    "declared_dependency_key": "evidence_epoch",
+    "plan_dependency_value": 1,
+    "mutated_dependency_value": 2,
+    "dep_set": [
+      "evidence_epoch"
+    ],
+    "domain_predicate": "valid_epoch"
+  }
+]
